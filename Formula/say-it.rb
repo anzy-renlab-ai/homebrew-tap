@@ -1,8 +1,8 @@
 class SayIt < Formula
-  desc "Pronounce 2,005 developer jargon names out loud, each confidence-tagged"
+  desc "Pronounce 2,008 developer jargon names out loud, each confidence-tagged"
   homepage "https://pronounce.renlab.ai"
-  url "https://github.com/anzy-renlab-ai/pronounce/releases/download/v2.50.0/say-it-2.50.0.tar.gz"
-  sha256 "6bdf6b3ad2c43d919b54bdac93cbb0a3f226c8a431685fce5ea9ce9a1cd52ab3"
+  url "https://github.com/anzy-renlab-ai/pronounce/releases/download/v2.51.0/say-it-2.51.0.tar.gz"
+  sha256 "e6cdf034aa8a602a164c874051f26cdf9e7b69fc364179f96d591c6447bc36df"
   license "MIT"
 
   def install
